@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /site-check/report/index.html
+Disallow: /report/index.html
+
+Sitemap: https://hcseoul01-hc.github.io/site-check/sitemap.xml

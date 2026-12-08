@@ -1,0 +1,38 @@
+/* 프리챌 홈페이지 진단 — 소개 페이지 전용 (check.css 위에 얹어 씀) */
+.sec { padding: 56px 0; border-top: 1px solid var(--line-soft); }
+.sec-title { font-size: clamp(24px, 3vw, 30px); margin-top: 10px; }
+.sec-sub { margin-top: 10px; color: var(--muted); max-width: 640px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 28px; }
+.box { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+.box h3 { font-size: 18px; }
+.box p { margin-top: 8px; color: var(--ink-2); font-size: 14.5px; }
+.box .num { font-family: var(--serif); color: var(--terra); font-size: 14px; }
+.box ul { margin: 12px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; line-height: 1.75; }
+.pkg-card { display: flex; flex-direction: column; }
+.pkg-card.is-pick { border-color: var(--terra); box-shadow: 0 18px 40px -28px rgba(200, 90, 50, .55); }
+.pkg-tag { display: inline-block; align-self: flex-start; font-size: 12px; font-weight: 600; color: var(--terra-deep); background: var(--terra-soft); border-radius: 99px; padding: 3px 10px; margin-bottom: 10px; }
+.price { font-family: var(--serif); font-size: 28px; margin-top: 12px; }
+.price small { font-family: var(--sans); font-size: 13px; color: var(--muted); margin-left: 4px; }
+.pkg-meta { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.pkg-card ul { flex: 1; }
+.pkg-note { margin-top: 16px; font-size: 13px; color: var(--muted); }
+.steps-row { counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 28px; }
+.steps-row li { list-style: none; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+.steps-row li::before { counter-increment: s; content: "0" counter(s); font-family: var(--serif); color: var(--terra); display: block; margin-bottom: 6px; }
+.steps-row b { display: block; font-size: 16px; }
+.steps-row span { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-2); }
+.steps-row { padding: 0; }
+.who { display: grid; grid-template-columns: 1fr 1.4fr; gap: 28px; align-items: start; margin-top: 28px; }
+.who-quote { font-family: var(--serif); font-size: 22px; line-height: 1.5; }
+.who dl { margin: 0; display: grid; grid-template-columns: 88px 1fr; gap: 8px 14px; font-size: 14.5px; }
+.who dt { color: var(--muted); }
+.who dd { margin: 0; color: var(--ink-2); }
+.faq details { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin-top: 10px; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq details p { margin-top: 10px; color: var(--ink-2); font-size: 14.5px; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+@media (max-width: 860px) {
+  .grid3, .grid2, .steps-row, .who { grid-template-columns: 1fr; }
+}
+.hero h1, .sec-title, .cta-card h2 { word-break: keep-all; }
